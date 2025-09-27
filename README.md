@@ -1,2 +1,1 @@
-# Ecommerce-Website
-this is Ecommerce Website with next gen Features.
+An open-source e-commerce solution with a feature-rich customer front-end and a complete admin dashboard.
